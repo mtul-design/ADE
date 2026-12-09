@@ -21,3 +21,4 @@ ADE works best together with the skills it references:
 | RTK — token-optimized command output | https://github.com/rtk-ai/rtk |
 | Superpowers — agentic skills framework | https://github.com/obra/superpowers |
 | Grill-me / grilling — relentless requirements interview | https://github.com/mattpocock/skills |
+| memory-management — two-level agent memory | https://github.com/mtul-design/memory-management |
